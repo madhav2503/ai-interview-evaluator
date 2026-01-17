@@ -1,0 +1,5953 @@
+[
+  {
+    "id": 0,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 1,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 2,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 3,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 4,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 5,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 6,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 7,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 8,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 9,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 10,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 11,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 12,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 13,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 14,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 15,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 16,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 17,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 18,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 19,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 20,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 21,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 22,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 23,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 24,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 25,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 26,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 27,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 28,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 29,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 30,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 31,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 32,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 33,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 34,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 35,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 36,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 37,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 38,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 39,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 40,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 41,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 42,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 43,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 44,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 45,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 46,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 47,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 48,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 49,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 50,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 51,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 52,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 53,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 54,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 55,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 56,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 57,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 58,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 59,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 60,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 61,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 62,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 63,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 64,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 65,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 66,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 67,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 68,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 69,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 70,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 71,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 72,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 73,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 74,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 75,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 76,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 77,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 78,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 79,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 80,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 81,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 82,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 83,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 84,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 85,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 86,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 87,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 88,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 89,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 90,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 91,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 92,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 93,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 94,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 95,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 96,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 97,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 98,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 99,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 100,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 101,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 102,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 103,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 104,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 105,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 106,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 107,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 108,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 109,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 110,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 111,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 112,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 113,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 114,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 115,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 116,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 117,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 118,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 119,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 120,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 121,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 122,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 123,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 124,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 125,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 126,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 127,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 128,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 129,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 130,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 131,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 132,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 133,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 134,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 135,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 136,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 137,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 138,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 139,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 140,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 141,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 142,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 143,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 144,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 145,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 146,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 147,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 148,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 149,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 150,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 151,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 152,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 153,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 154,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 155,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 156,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 157,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 158,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 159,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 160,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 161,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 162,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 163,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 164,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 165,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 166,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 167,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 168,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 169,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 170,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 171,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 172,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 173,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 174,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 175,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 176,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 177,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 178,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 179,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 180,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 181,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 182,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 183,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 184,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 185,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 186,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 187,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 188,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 189,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 190,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 191,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 192,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 193,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 194,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 195,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 196,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 197,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 198,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 199,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 200,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 201,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 202,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 203,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 204,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 205,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 206,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 207,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 208,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 209,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 210,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 211,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 212,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 213,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 214,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 215,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 216,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 217,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 218,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 219,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 220,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 221,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 222,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 223,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 224,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 225,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 226,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 227,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 228,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 229,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 230,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 231,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 232,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 233,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 234,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 235,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 236,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 237,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 238,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 239,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 240,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 241,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 242,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 243,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 244,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 245,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 246,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 247,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 248,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 249,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 250,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 251,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 252,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 253,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 254,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 255,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 256,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 257,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 258,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 259,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 260,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 261,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 262,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 263,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 264,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 265,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 266,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 267,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 268,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 269,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 270,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 271,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 272,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 273,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 274,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 275,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 276,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 277,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 278,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 279,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 280,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 281,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 282,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 283,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 284,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 285,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 286,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 287,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 288,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 289,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 290,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 291,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 292,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 293,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 294,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 295,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 296,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 297,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 298,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 299,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 300,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 301,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 302,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 303,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 304,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 305,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 306,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 307,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 308,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 309,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 310,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 311,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 312,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 313,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 314,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 315,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 316,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 317,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 318,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 319,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 320,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 321,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 322,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 323,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 324,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 325,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 326,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 327,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 328,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 329,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 330,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 331,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 332,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 333,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 334,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 335,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 336,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 337,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 338,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 339,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 340,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 341,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 342,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 343,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 344,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 345,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 346,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 347,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 348,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 349,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 350,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 351,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 352,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 353,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 354,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 355,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 356,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 357,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 358,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 359,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 360,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 361,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 362,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 363,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 364,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 365,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 366,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 367,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 368,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 369,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 370,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 371,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 372,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 373,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 374,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 375,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 376,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 377,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 378,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 379,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 380,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 381,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 382,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 383,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 384,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 385,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 386,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 387,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 388,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 389,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 390,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 391,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 392,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 393,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 394,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 395,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 396,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 397,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 398,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 399,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 400,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 401,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 402,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 403,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 404,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 405,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 406,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 407,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 408,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 409,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 410,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 411,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 412,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 413,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 414,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 415,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 416,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 417,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 418,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 419,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 420,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 421,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 422,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 423,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 424,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 425,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 426,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 427,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 428,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 429,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 430,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 431,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 432,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 433,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 434,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 435,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 436,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 437,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 438,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 439,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 440,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 441,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 442,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 443,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 444,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 445,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 446,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 447,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 448,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 449,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 450,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 451,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 452,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 453,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 454,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 455,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 456,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 457,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 458,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 459,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 460,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 461,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 462,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 463,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 464,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 465,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 466,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 467,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 468,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 469,
+    "question": "What is gradient descent?",
+    "expected_answer": "Gradient descent is an optimization algorithm used to minimize loss by updating parameters iteratively.",
+    "keywords": [
+      "gradient descent",
+      "optimization",
+      "loss",
+      "parameters"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 470,
+    "question": "What is normalization in machine learning?",
+    "expected_answer": "Normalization scales features to a similar range to improve model convergence.",
+    "keywords": [
+      "normalization",
+      "scaling",
+      "features",
+      "range"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 471,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 472,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 473,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 474,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 475,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 476,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 477,
+    "question": "Why should we hire you?",
+    "expected_answer": "A good answer aligns skills, experience, and motivation with the role.",
+    "keywords": [
+      "hire",
+      "fit",
+      "skills",
+      "motivation"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 478,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 479,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 480,
+    "question": "Explain bias-variance tradeoff.",
+    "expected_answer": "The bias-variance tradeoff explains the balance between model simplicity and complexity to minimize total error.",
+    "keywords": [
+      "bias",
+      "variance",
+      "tradeoff",
+      "error"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 481,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 482,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 483,
+    "question": "Tell me about yourself.",
+    "expected_answer": "A strong answer summarizes background, skills, and career goals confidently.",
+    "keywords": [
+      "background",
+      "skills",
+      "experience",
+      "goals"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 484,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 485,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 486,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 487,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 488,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 489,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 490,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 491,
+    "question": "Describe a challenge you faced and how you handled it.",
+    "expected_answer": "A good answer explains the challenge, actions taken, and results learned.",
+    "keywords": [
+      "challenge",
+      "solution",
+      "learning",
+      "result"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 492,
+    "question": "How do you handle pressure?",
+    "expected_answer": "An effective answer shows calmness, prioritization, and problem-solving under stress.",
+    "keywords": [
+      "pressure",
+      "stress",
+      "prioritization",
+      "calm"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 493,
+    "question": "What are your strengths?",
+    "expected_answer": "A strong answer highlights relevant strengths with examples.",
+    "keywords": [
+      "strengths",
+      "skills",
+      "examples"
+    ],
+    "round": "hr"
+  },
+  {
+    "id": 494,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 495,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 496,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 497,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 498,
+    "question": "What is overfitting in machine learning?",
+    "expected_answer": "Overfitting occurs when a model learns training data too well including noise, leading to poor performance on unseen data.",
+    "keywords": [
+      "overfitting",
+      "training data",
+      "generalization",
+      "noise"
+    ],
+    "round": "technical"
+  },
+  {
+    "id": 499,
+    "question": "What is precision and recall?",
+    "expected_answer": "Precision measures correctness of positive predictions, while recall measures coverage of actual positives.",
+    "keywords": [
+      "precision",
+      "recall",
+      "classification",
+      "metrics"
+    ],
+    "round": "technical"
+  }
+]

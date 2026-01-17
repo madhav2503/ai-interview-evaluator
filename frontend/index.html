@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Interview Evaluator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+  <!-- Header -->
+  <header>
+    <h1>🤖 AI Interview Evaluator</h1>
+    <p>Answer the question and get instant AI feedback</p>
+  </header>
+
+  <!-- Main Content -->
+  <div class="main-grid">
+
+    <!-- LEFT: Question & Answer -->
+    <div class="left-panel">
+      <label>Interview Question</label>
+      <!-- Round Selection -->
+    <label>Select Interview Round</label>
+    <select id="round">
+    <option value="">-- Select Round --</option>
+    <option value="technical">Technical Round</option>
+    <option value="hr">HR Round</option>
+    </select>
+
+    <button onclick="startInterview()">Start Interview</button>
+
+    <!-- Question Display -->
+    <div class="question-box hidden" id="questionBox">
+        <h3 id="questionText"></h3>
+    </div>
+
+
+      <label>Your Answer</label>
+      <textarea id="answer" placeholder="Type your answer here..."></textarea>
+
+      <button onclick="evaluateAnswer()">Evaluate Answer</button>
+    </div>
+
+    <!-- RIGHT: Results -->
+    <div class="right-panel hidden" id="result">
+
+      <!-- Circular Score -->
+      <div class="score-section">
+        <svg width="140" height="140" class="progress-ring">
+          <circle class="progress-ring-bg" cx="70" cy="70" r="60"/>
+          <circle class="progress-ring-circle" cx="70" cy="70" r="60" id="progressCircle"/>
+        </svg>
+        <div class="score-text" id="finalScore">0</div>
+      </div>
+
+      <!-- Breakdown -->
+      <div class="breakdown">
+        <h3>Score Breakdown</h3>
+        <p>Semantic: <span id="semantic"></span></p>
+        <p>Keywords: <span id="keyword"></span></p>
+        <p>Length: <span id="length"></span></p>
+        <p>Grammar: <span id="grammar"></span></p>
+      </div>
+
+      <!-- Explanation -->
+      <div class="explanation">
+        <h3>🧠 AI Explanation</h3>
+        <p id="explanationText"></p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
